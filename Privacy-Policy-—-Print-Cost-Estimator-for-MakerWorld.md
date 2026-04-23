@@ -1,4 +1,3 @@
-Privacy Policy — Print Cost Estimator for MakerWorld
 Last updated: April 2026
 Data we collect
 The Extension does not collect, transmit or store any personal data. It does not track your browsing history, behavior, or identity.
